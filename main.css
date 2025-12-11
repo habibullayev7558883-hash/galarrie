@@ -1,0 +1,193 @@
+/* libre-baskerville-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Libre Baskerville';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/libre-baskerville-v24-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* libre-baskerville-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Libre Baskerville';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/libre-baskerville-v24-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+*{
+    box-sizing: border-box;
+}
+
+.container{
+    width: 1400px;
+}
+
+.body{
+    padding: 0px 20px;
+    margin: 0 auto;
+}
+
+h3, p{
+    margin: 0;
+}
+
+.header{
+    border-bottom: 1px solid #E5E5E5;
+    padding-bottom: 40px;
+    padding-top: 40px;
+}
+
+.header__wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__link{
+    text-decoration: none;
+    font-family: Libre Baskerville;
+font-weight: 700;
+font-size: 12px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 2.57px;
+text-align: right;
+color: #7D7D7D;
+}
+
+
+.hero{
+    padding-top: 40px;
+}
+
+.hero__parent{
+    display: grid;
+    grid-template-columns:  310px 310px 310px 310px;
+    grid-template-rows: 200px 200px 200px 200px 200px 200px 200px;
+    gap: 40px;
+}
+
+.hero__box{
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    padding: 32px;
+}
+
+.hero__title{
+    font-family: Libre Baskerville;
+font-weight: 700;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0px;
+color: #FFFFFF;
+margin-bottom: 7px;
+}
+
+.hero__desc{
+    font-family: Libre Baskerville;
+font-weight: 400;
+font-size: 13px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0px;
+color: #FFFFFF;
+}
+
+.hero__box:nth-child(1){
+    grid-area: 1/1;
+    background-image: url(./images/Mask.png);
+}
+
+.hero__box:nth-child(2){
+    grid-area: 2/1/4/1;
+    background-image: url(./images/Mask1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hero__box:nth-child(3){
+    grid-area: 4/1/7/1;
+    background-image: url(./images/Mask2.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hero__box:nth-child(4){
+    grid-area: 7/1;
+    background-image: url(./images/Bitmap.png);
+}
+
+.hero__box:nth-child(5){
+    grid-area: 1/2/3/3;
+    background-image: url(./images/Bitmap1.png);
+}
+
+.hero__box:nth-child(6){
+    grid-area: 3/2;
+    background-image: url(./images/Bitmap2.png);
+}
+
+.hero__box:nth-child(7){
+    grid-area: 4/2/6/2;
+    background-image: url(./images/Bitmap3.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hero__box:nth-child(8){
+    grid-area: 6/2/8/2;
+    background-image: url(./images/Bitmap4.png);
+    background-repeat: no-repeat;
+    background-size: cover; 
+}
+
+.hero__box:nth-child(9){
+    grid-area: 1/3;
+    background-image: url(./images/Bitmap5.png);
+}
+
+.hero__box:nth-child(10){
+    grid-area: 2/3/5/3;
+    background-image: url(./images/Bitmap6.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hero__box:nth-child(11){
+    grid-area: 5/3/7/3;
+    background-image: url(./images/Bitmap7.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hero__box:nth-child(12){
+    grid-area: 7/3;
+    background-image: url(./images/Bitmap8.png);
+
+}
+
+.hero__box:nth-child(13){
+    grid-area: 1/4/3/4;
+    background-image: url(./images/Bitmap9.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hero__box:nth-child(14){
+    grid-area: 3/4;
+    background-image: url(./images/Bitmap8.png);
+
+}
+
+.hero__box:nth-child(15){
+    grid-area: 4/4;
+    background-image: url(./images/Bitmap10.png);
+}
+
+.hero__box:nth-child(16){
+    grid-area: 5/4/8/4;
+    background-image: url(./images/Bitmap11.png);
+}
