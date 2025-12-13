@@ -187,4 +187,6 @@ color: #FFFFFF;
 .hero__box:nth-child(16){
     grid-area: 5/4/8/4;
     background-image: url(./images/Bitmap11.png);
+    background-repeat: no-repeat;
+    background-size: cover;
 }
